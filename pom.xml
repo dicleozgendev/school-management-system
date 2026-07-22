@@ -8,10 +8,10 @@
 		<version>4.0.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.Dicle</groupId>
-	<artifactId>okul-yonetim</artifactId>
+	<groupId>com.dicle</groupId>
+	<artifactId>school-management</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>okul-yonetim</name>
+	<name>school-management</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>

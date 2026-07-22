@@ -1,11 +1,11 @@
-package com.Dicle.okul_yonetim
+package com.dicle.school_management
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-class OkulYonetimApplication
+class SchoolManagementApplication
 
 fun main(args: Array<String>) {
-	runApplication<OkulYonetimApplication>(*args)
+	runApplication<SchoolManagementApplication>(*args)
 }
